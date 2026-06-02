@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "autor_id": 1344704721226698755,
+    "autor": "Callas",
+    "nome": "isa",
+    "faccao": "vendetta",
+    "data": "01/06",
+    "telefone": "33333333",
+    "tipo": "Parceria",
+    "itens": [
+      "M1911"
+    ],
+    "valores": {
+      "M1911": "R$26.000"
+    },
+    "quantidade": 3,
+    "obs": "",
+    "status": "confirmada",
+    "criada_em": "01/06/2026 21:10",
+    "confirmada_por": "Callas",
+    "confirmada_em": "01/06/2026 21:11"
+  },
+  {
+    "id": 2,
+    "autor_id": 292079962419101699,
+    "autor": "Gbr",
+    "nome": "xxx",
+    "faccao": "xxx",
+    "data": "xxx",
+    "telefone": "xxx",
+    "tipo": "Parceria",
+    "itens": [
+      "Muni De Fuzil"
+    ],
+    "valores": {
+      "Muni De Fuzil": "R$143"
+    },
+    "quantidade": 15000,
+    "obs": "",
+    "status": "pendente",
+    "criada_em": "01/06/2026 21:14"
+  },
+  {
+    "id": 3,
+    "autor_id": 292079962419101699,
+    "autor": "Gbr",
+    "nome": "gabriel",
+    "faccao": "vendetta",
+    "data": "02/06",
+    "telefone": "555 555",
+    "tipo": "Parceria",
+    "itens": [
+      "Muni De Fuzil"
+    ],
+    "valores": {
+      "Muni De Fuzil": "R$143"
+    },
+    "quantidade": 15000,
+    "valor_total": "R$2.145.000,00",
+    "obs": "",
+    "status": "pendente",
+    "criada_em": "02/06/2026 14:04"
+  }
+]

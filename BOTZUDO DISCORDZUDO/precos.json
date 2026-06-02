@@ -1,0 +1,27 @@
+{
+  "muni de fuzil": {
+    "CNPJ": "R$165",
+    "CPF": "R$165",
+    "Parceria": "R$143"
+  },
+  "muni de pistola": {
+    "CNPJ": "R$90",
+    "CPF": "R$90",
+    "Parceria": "R$78"
+  },
+  "muni de sub": {
+    "CNPJ": "R$120",
+    "CPF": "R$120",
+    "Parceria": "R$135"
+  },
+  "m1911": {
+    "CNPJ": "R$30.000",
+    "CPF": "R$30.000",
+    "Parceria": "R$26.000"
+  },
+  "five": {
+    "CNPJ": "R$45.000",
+    "CPF": "R$45.000",
+    "Parceria": "R$35.000"
+  }
+}

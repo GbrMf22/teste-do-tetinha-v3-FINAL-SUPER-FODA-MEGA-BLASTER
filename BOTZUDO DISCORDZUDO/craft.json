@@ -1,0 +1,56 @@
+{
+  "muni_fuzil": {
+    "nome": "Muni de Fuzil",
+    "quantidade_produzida": 250,
+    "ingredientes": {
+      "Dinheiro Sujo": 500,
+      "Estojos Automaticos": 250,
+      "Polvora": 48
+    }
+  },
+  "estojos_automaticos": {
+    "nome": "Estojos Automaticos",
+    "quantidade_produzida": 250,
+    "ingredientes": {
+      "Dinheiro Sujo": 500,
+      "Aluminio": 150,
+      "Cobre": 160
+    }
+  },
+  "muni_sub": {
+    "nome": "Muni de Sub",
+    "quantidade_produzida": 250,
+    "ingredientes": {
+      "Dinheiro Sujo": 400,
+      "Estojos Semi Automaticos": 250,
+      "Polvora": 30
+    }
+  },
+  "estojos_semi_automaticos": {
+    "nome": "Estojos Semi Automaticos",
+    "quantidade_produzida": 250,
+    "ingredientes": {
+      "Dinheiro Sujo": 350,
+      "Aluminio": 105,
+      "Cobre": 120
+    }
+  },
+  "muni_pistola": {
+    "nome": "Muni de Pistola",
+    "quantidade_produzida": 250,
+    "ingredientes": {
+      "Dinheiro Sujo": 250,
+      "Estojo Municao": 250,
+      "Polvora": 24
+    }
+  },
+  "estojo_municao": {
+    "nome": "Estojo Municao",
+    "quantidade_produzida": 250,
+    "ingredientes": {
+      "Dinheiro Sujo": 250,
+      "Aluminio": 75,
+      "Cobre": 80
+    }
+  }
+}
